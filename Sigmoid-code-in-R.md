@@ -1,4 +1,4 @@
-![Link to code](https://github.com/elviragilazutdinova/DMI_SPEC/blob/master/Sigmoid.Rhistory)
+![https://github.com/elviragilazutdinova/DMI_SPEC/blob/master/Sigmoid.Rhistory](Link to Code)
 
 `sigmoid = function(x) { 1 / (1+exp(-x)) }
 plot(x, sigmoid(x), col='blue')
